@@ -1,0 +1,10 @@
+external_id,name,email,country,annual_revenue,created_at
+MX-601,Valid Ventures,team@validventures.example,US,640000.00,2021-03-15
+MX-602,No At Sign Corp,billing.noatsign.example,US,120000.00,2020-02-02
+MX-603,Three Letter Country,ops@threeletter.example,USA,90000.00,2022-04-04
+MX-604,Negative Revenue Ltd,cfo@negative.example,GB,-15000.00,2019-09-09
+MX-605,Impossible Date Inc,hello@impossible.example,US,300000.00,2023-02-30
+MX-606,"=HYPERLINK(""http://example.com"",""click"")",not-an-email,US,1.00,2024-01-01
+MX-607,Missing Revenue Co,ap@missing.example,DE,,2021-08-08
+,No External Id GmbH,info@noid.example,DE,410000.00,2020-10-10
+MX-609,Another Valid One,hi@anothervalid.example,CA,275000.00,2022-12-12

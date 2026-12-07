@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: intake
+  datasource:
+    url: jdbc:postgresql://localhost:5432/intake
+    username: intake
+    password: intake
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+
+logging:
+  level:
+    com.example.intake: INFO

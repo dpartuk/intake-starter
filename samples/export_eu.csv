@@ -1,0 +1,6 @@
+external_id;name;email;country;annual_revenue;created_at
+EU-401;Van der Berg B.V.;info@vdberg.example;NL;1.234.567,89;03/04/2021
+EU-402;Rossi & Figli S.r.l.;amministrazione@rossi.example;IT;845.000,00;15/09/2019
+EU-403;Kowalski Sp. z o.o.;biuro@kowalski.example;PL;2.050.000,50;01/12/2020
+EU-404;Nordic Fjell AS;post@fjell.example;NO;399.999,99;12/06/2022
+EU-405;Garcia Hermanos S.L.;contacto@garcia.example;ES;1.500.000,00;07/08/2018

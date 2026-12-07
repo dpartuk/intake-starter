@@ -1,0 +1,11 @@
+external_id,name,email,country,annual_revenue,created_at
+ACC-001,Northwind Traders,ops@northwind.example,US,1250000.00,2019-04-12
+ACC-002,Contoso Ltd,billing@contoso.example,GB,830000.50,2020-11-03
+ACC-003,Fabrikam Inc,finance@fabrikam.example,US,4200000.00,2018-01-27
+ACC-004,Tailspin Toys,hello@tailspin.example,CA,310000.00,2021-06-15
+ACC-005,Wide World Importers,ap@wideworld.example,NL,2750000.00,2017-09-30
+ACC-006,Litware,team@litware.example,IL,640000.00,2022-02-14
+ACC-007,Adventure Works,sales@adventure.example,AU,1980000.00,2016-08-08
+ACC-008,Proseware,info@proseware.example,DE,505000.75,2023-03-21
+ACC-009,Lucerne Publishing,accounts@lucerne.example,FR,720000.00,2020-05-05
+ACC-010,Coho Winery,orders@coho.example,ES,145000.00,2024-10-01

@@ -1,0 +1,9 @@
+external_id,name,email,country,annual_revenue,created_at,notes
+NT-301,"Acme, Inc.",purchasing@acme.example,US,3100000.00,2017-03-03,"Key account. Renewal in Q2."
+NT-302,Globex Corporation,ap@globex.example,US,12500000.00,2012-10-10,"Contact: Hank
+Prefers phone calls.
+Do not email on Fridays."
+NT-303,"Initech, LLC",bill@initech.example,US,450000.00,2019-06-06,
+NT-304,"Umbrella ""Health"" Group",legal@umbrella.example,GB,9800000.00,2016-12-12,"Quoted name, see legal."
+NT-305,Soylent Foods,hello@soylent.example,US,780000.00,2022-07-07,"Line one
+Line two, with a comma"

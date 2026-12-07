@@ -1,0 +1,6 @@
+external_id,name,email,country,annual_revenue,created_at
+DUP-501,Pinnacle Partners,hello@pinnacle.example,US,500000.00,2020-01-01
+DUP-502,Summit Group,info@summit.example,US,750000.00,2019-05-05
+DUP-501,Pinnacle Partners LLC,finance@pinnacle.example,US,525000.00,2020-01-01
+DUP-503,Harbor Holdings,ir@harbor.example,GB,1200000.00,2018-03-03
+DUP-502,Summit Group International,info@summit.example,US,780000.00,2019-05-05

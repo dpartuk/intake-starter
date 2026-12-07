@@ -1,0 +1,5 @@
+﻿external_id,name,email,country,annual_revenue,created_at
+BOM-201,Blue Yonder Airlines,travel@blueyonder.example,US,8900000.00,2014-05-20
+BOM-202,Margie's Travel,margie@margies.example,US,410000.00,2020-08-17
+BOM-203,Trey Research,lab@treyresearch.example,GB,1300000.00,2019-02-25
+BOM-204,Alpine Ski House,skis@alpine.example,CH,670000.00,2021-11-09

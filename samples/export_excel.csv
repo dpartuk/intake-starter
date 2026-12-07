@@ -1,0 +1,7 @@
+external_id,name,email,country,annual_revenue,created_at
+XL-101,Société Générale Paris,compta@sgparis.example,FR,5400000.00,2018-03-14
+XL-102,Müller & Söhne GmbH,info@mueller-soehne.example,DE,2100000.00,2015-07-01
+XL-103,Café Olé,hola@cafeole.example,ES,98000.00,2022-09-19
+XL-104,Straße Logistik,kontakt@strasse.example,DE,760000.00,2019-12-02
+XL-105,Françoise Dupré Conseil,fd@dupre.example,FR,230000.00,2021-04-30
+XL-106,Zoë’s Bakery,zoe@zoes.example,GB,61000.00,2023-01-11
